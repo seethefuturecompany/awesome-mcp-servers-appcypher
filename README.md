@@ -1,4 +1,4 @@
-# Awesome MCP Servers ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
+﻿# Awesome MCP Servers ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
 
 A curated list of awesome Model Context Protocol (MCP) servers. MCP is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations. This list focuses on production-ready and experimental MCP servers that extend AI capabilities through file access, database connections, API integrations, and other contextual services.
 
@@ -336,6 +336,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 ## 💹 <a name="finance"></a>Finance
 
 > Financial data and cryptocurrency information services.
+
+- <img src="https://nexapilot.xyz/favicon.ico" height="14"/> [NexaPilot](https://github.com/seethefuturecompany/nexapilot/tree/main/mcp)<sup><sup>⭐</sup></sup> - Official zero-dependency Node.js MCP server for automated B2B overdue invoice follow-up (Email + WhatsApp), payment-promise tracking, and accounts receivable workflows.
 
 - <img src="https://docs.octagonagents.com/logo.svg" alt="Octagon Logo" height="14"/> [Octagon](https://github.com/OctagonAI/octagon-mcp-server)<sup><sup>⭐</sup></sup> - Deliver real-time market intelligence with extensive private and public market data.
 - <img src="https://cdn.simpleicons.org/coinmarketcap/FF8C00" height="14"/> [CoinMarket](https://github.com/anjor/coinmarket-mcp-server) - Coinmarket API integration for cryptocurrency data
